@@ -27,7 +27,7 @@
                 |---> If ❓ General QnA
                 |         |
                 |         v
-                |     [Custom LLM - General Answer]
+                |     [Mistral (Ollama) - General Answer]
                 |
                 |---> If 📄 PDF-based RAG
                 |         |
@@ -54,7 +54,7 @@
     |---> [LangChain Prompt Builder (Templates)]
     |
     v
-    [Custom LLM API (Docker/VM)]
+    [Mistral (Ollama) API (Docker/VM)]
     |
     v
     [Answer Generated → Send to Frontend]
