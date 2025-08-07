@@ -1,0 +1,12 @@
+langchain
+streamlit
+streamlit-mic-recorder
+openai
+faiss-cpu
+tiktoken
+langchain-community
+streamlit-camera-input-live
+PyPDF2
+pdf2image 
+pypdf
+python-dotenv
