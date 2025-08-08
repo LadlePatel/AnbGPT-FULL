@@ -60,7 +60,7 @@ def get_rag_chain(source: List[str], chat_sessionID:str):
 
 
     #llm = ChatOpenAI(model="gpt-4o-mini") # type: ignore
-    llm = ChatOllama(model="mistral", base_url="http://localhost:11434")
+    llm = ChatOllama(model="mistral", base_url="http://ollama:11434")
 
     history_aware_retriever = create_history_aware_retriever(
         llm, compression_retriever, contextualize_q_prompt
@@ -101,6 +101,6 @@ def get_simple_chain(sources: List[str]):
         MessagesPlaceholder("chat_history"),
         ("human", "{input}")
     ])
-    llm = ChatOllama(model="mistral", base_url="http://localhost:11434")
+    llm = ChatOllama(model="mistral", base_url="http://ollama:11434")
     #llm = ChatOpenAI(model="gpt-4o-mini")  # or your custom model
     return LLMChain(llm=llm, prompt=prompt_template)
